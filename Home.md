@@ -1,1 +1,3 @@
 On this page you'll be able to find links to a great deal of information regarding the game, as well as a bug tracker, bugs already fixed, and so on.
+
+Probably the most informative link of all, is EvilHack's entry on the NetHack Wiki - [https://nethackwiki.com/wiki/EvilHack](https://nethackwiki.com/wiki/EvilHack). This entry is constantly being updated, either by myself or various members of the NetHack community. The wiki for this github repository will focus more on additional content I'd like to add to the game, tracking known bugs, and listing bugs fixed/content already added (historical data).
